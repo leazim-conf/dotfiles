@@ -1,1 +1,2 @@
 (include "volume/volume.yuck")
+(include "sysinfo/sysinfo.yuck")

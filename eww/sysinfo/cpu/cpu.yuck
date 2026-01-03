@@ -1,0 +1,29 @@
+(defpoll cpu-value
+  :interval "2s" "~/.config/scripts/config-scripts/get_cpu_usage.sh"
+)
+
+(defwidget cpu-box []
+  (box
+    :class "cpu-box"
+    :orientation "h"
+    :halign "center"
+    :valign "center" 
+    :space-evenly false
+    (config-label-cpu-box :cpu-value cpu-value)
+  )
+)
+
+(defwidget config-label-cpu-box [cpu-value]
+    (box 
+      :class "config-label-cpu-box" 
+      :orientation "h" 
+      :halign "center"
+      :valign "center" 
+      :space-evenly false   
+      (label
+        :class "config-label-cpu"
+        :text "󰍛  ${cpu-value}"
+        :justify "center"
+      )
+  )
+)

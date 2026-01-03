@@ -1,0 +1,16 @@
+# Main Sway configuration
+include /etc/sway/config.d/*
+
+# Include modular configs
+include $HOME/.config/sway/config.d/*.conf
+
+# Variables
+set $mod Mod4
+set $left Left
+set $down Down
+set $up Up
+set $right Right
+set $term kitty
+
+# Startup programs
+exec feh --bg-fill ~/Images/Wallpapers/3141091.jpg

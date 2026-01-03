@@ -18,7 +18,7 @@
     :reveal true
     :duration "500ms"
     (box
-      :class "volume-widgett-box"
+      :class "volume-widgets-box"
       :orientation "v"
       :halign "center"
       :valign "center"

@@ -1,0 +1,29 @@
+(defpoll mem-value
+  :interval "2s" "~/.config/scripts/config-scripts/get_mem_usage.sh"
+)
+
+(defwidget mem-box []
+  (box
+    :class "mem-box"
+    :orientation "h"
+    :halign "center"
+    :valign "center" 
+    :space-evenly false
+    (config-label-mem-box :mem-value mem-value)
+  )
+)
+
+(defwidget config-label-mem-box [mem-value]
+    (box 
+      :class "config-label-mem-box" 
+      :orientation "h" 
+      :halign "center"
+      :valign "center" 
+      :space-evenly false   
+      (label
+        :class "config-label-mem"
+        :text "  ${mem-value} Gb"
+        :justify "center"
+      )
+  )
+)

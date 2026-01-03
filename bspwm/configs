@@ -12,10 +12,11 @@ function global_configs() {
   bspc config borderless_monocle   true
   bspc config gapless_monocle      true
 
-  bspc rule -a firefox desktop='^3'
-  bspc rule -a brave desktop='^3'
-  bspc rule -a discord desktop='^4'
-  bspc rule -a Screenkey manage=off
+  #MOVE AND RESIZE
+  bspc config mouse_modifier mod4
+  bspc config mouse_action1 move
+  bspc config mouse_action2 resize_side
+  bspc config mouse_action3 resize_corner
   
   log_info "Setup global configs" "$log_file_bspwm"
 }

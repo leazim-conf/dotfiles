@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+source $HOME/.config/scripts/setup-scripts/logs.sh
+log_file_bspwm="$HOME/.local/share/logs/bspwm.log"
+
+function window_rules() {
+  bspc rule -a vivaldi desktop='^3'
+  bspc rule -a discord desktop='^4'
+  bspc rule -a Screenkey manage=off
+
+  log_info "Setup window rules" "$log_file_bspwm"
+}

@@ -2,48 +2,58 @@
 # wm independent hotkeys
 #
 
-# terminal emulator
+############
+# TERMINAL #
+############
 super + Return
-  alacritty
+  kitty
+
+super + shift + Return
+    bspc rule -a "*" -o state=floating center=on && kitty
 
 # program launcher
 # make sxhkd reload its configuration files:
 super + Escape
 	pkill -USR1 -x sxhkd
 
-# dmenu
-
+#############
+# DMENU/EWW #
+#############
 super + p
 	exec ~/.config/scripts/config-scripts/dmenu-binaries.sh
 
-#
-# bspwm hotkeys
-#
+#################
+# BSPWM HOTKEYS #
+#################
 
-#next and previous workspaces
+# MOVE FLOATING WINDOW WITH ARROWS
+super + alt {Left,Down,Up,Right}
+    bspc node -v {-20 0,0 20,0 -20,20 0}
+
+#NEXT AND PREV WORKSPACES
 super + ctrl + {Left,Right}
     bspc desktop -f {prev,next}
 
-# send and focus to another workspace
+# SEND TO NEXT/PREV WORKSPACE
 super + shift + {Right,Left}
     DIR={next,prev}; \
     bspc node -d "$DIR";
 
-# quit/restart bspwm
+# QUIT/RESTART BSPWM
 super + alt + {q,r}
 	bspc {quit,wm -r}
 
-# close and kill
+# CLOSE
 super + q
-	bspc node -{c,k}
+	bspc node -c
 
-# alternate between the tiled and monocle layout
+# KILL
+super + shift + q
+	bspc node -k
+
+# ALTERNATE BETWEEN THE TILED AND MONOCLE LAYOUT
 super + m
 	bspc desktop -l next
-
-# send the newest marked node to the newest preselected node
-super + y
-	bspc node newest.marked.local -n newest.!automatic.local
 
 # swap the current node and the biggest window
 super + g
@@ -53,47 +63,50 @@ super + g
 # state/flags
 #
 
-# set the window state
+# SET WINDOW STATE
+# t TILED 
+# T PSEUDO TILED 
+# S FLOATING 
+# F FULLSCREEN
 super + {t,shift + t,s,f}
 	bspc node -t {tiled,pseudo_tiled,floating,fullscreen}
 
-# set the node flags
-super + ctrl + {m,x,y,z}
-	bspc node -g {marked,locked,sticky,private}
+# MARK A NODE
+super + ctrl + m
+    bspc node -g marked
 
 #
 # focus/swap
 #
 
-# focus the node in the given direction
+# SWAP TO MARKED NODE
+super + bracket{left,right}
+    bspc node -s {prev.marked,next.marked}
+
+# FOCUS THE NODE 
+# USE HJKL VIM LIKE
 super + {_,shift + }{h,j,k,l}
 	bspc node -{f,s} {west,south,north,east}
 
-
-# focus the node for the given path jump
-super + {p,b,comma,period}
-	bspc node -f @{parent,brother,first,second}
-
-
-# focus the next/previous window in the current desktop
+# USE ARROWS
 super + {Left,Down,Up,Right}
 	bspc node -f {west,south,north,east}
 
-# focus the next/previous desktop in the current monitor
-super + bracket{left,right}
+# FOCUS THE NEXT/PREV DESKTOP IN THE CURRENT MONITOR 
+ctlr + super + bracket{left,right}
 	bspc desktop -f {prev,next}.local
 
-# focus the last node/desktop
+# FOCUS THE LAST NODE/DESKTOP
 super + {grave,Tab}
 	bspc {node,desktop} -f last
 
-# focus the older or newer node in the focus history
+# FOCUS THE OLDER OR LATEST NOODE IN THE FOCUS HISTORY
 super + {o,i}
 	bspc wm -h off; \
 	bspc node {older,newer} -f; \
 	bspc wm -h on
 
-# focus or send to the given desktop
+# FOCUS OR SEND TO THE GIVEN DESKTOP
 super + {_,shift + }{1-9,0}
 	bspc {desktop -f,node -d} '^{1-9,10}'
 
@@ -101,19 +114,19 @@ super + {_,shift + }{1-9,0}
 # preselect
 #
 
-# preselect the direction
+# PRESELECT THE DIRECTION
 super + ctrl + {h,j,k,l}
 	bspc node -p {west,south,north,east}
 
-# preselect the ratio
+# PRESELECT THE RATIO
 super + ctrl + {1-9}
 	bspc node -o 0.{1-9}
 
-# cancel the preselection for the focused node
+# CANCEL PRESELECTION
 super + ctrl + space
 	bspc node -p cancel
 
-# cancel the preselection for the focused desktop
+# CANCEL PRESELECTION FOR THE FOCUS DESKTOP
 super + ctrl + shift + space
 	bspc query -N -d | xargs -I id -n 1 bspc node id -p cancel
 

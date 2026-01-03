@@ -1,0 +1,29 @@
+(defpoll temp-value
+  :interval "2s" "~/.config/scripts/config-scripts/get_temp.sh"
+)
+
+(defwidget temp-box []
+  (box
+    :class "temp-box"
+    :orientation "h"
+    :halign "center"
+    :valign "center" 
+    :space-evenly false
+    (config-label-temp-box :temp-value temp-value)
+  )
+)
+
+(defwidget config-label-temp-box [temp-value]
+    (box 
+      :class "config-label-temp-box" 
+      :orientation "h" 
+      :halign "center"
+      :valign "center" 
+      :space-evenly false   
+      (label
+        :class "config-label-temp"
+        :text " ${temp-value} °C"
+        :justify "center"
+      )
+  )
+)

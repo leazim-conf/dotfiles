@@ -4,6 +4,8 @@ source $HOME/.config/scripts/setup-scripts/logs.sh
 local log_file_bspwm="$HOME/.local/share/logs/bspwm.log"
 
 function external_startup() {
+  
+  feh --bg-fill ~/Images/Wallpapers/3141091.jpg
 
   ## SXHKD
   if [[ ! $(pidof -q sxhkd) ]]; then 
@@ -15,5 +17,8 @@ function external_startup() {
 
   ## POLYBAR
   ~/.config/polybar/EP/launch.sh &
+
+  ##PICOM
+  #exec ~/.config/scripts/config-scripts/picom_toggle.sh
 
 }

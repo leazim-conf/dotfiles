@@ -1,0 +1,67 @@
+@import "temp/temp.scss"
+@import "cpu/cpu.scss"
+@import "mem/mem.scss"
+
+.sysinfo-window {
+  background: #383853;
+  border-radius: 3px;
+  border: none;
+}
+
+.sysinfo-widgets-box {
+  background: #383853;
+  border: none;
+  margin: 0px;
+}
+
+.sysinfo-widgets-left-box {
+  background: #242445;
+  border: none;
+  min-height: 55px;
+  min-width: 110px;
+  margin-right: 2px;
+}
+
+.sysinfo-widgets-topleft-box {
+  background: #383853;
+  border: none;
+  margin-bottom: 2px;
+  margin-right: 3px;
+  min-height: 30px;
+  min-width: 110px;
+}
+
+.sysinfo-widgets-bootomleft-box {
+  background: #000000;
+  border-radius: 6px;
+  border: 6px;
+  margin-top: 2px;
+  margin-right: 2px;
+  min-height: 30px;
+  min-width: 110px;
+}
+
+.sysinfo-widgets-right-box {
+  background: #242445;
+  border: none;
+  min-height: 60px;
+  min-width: 110px;
+}
+
+.sysinfo-widgets-topright-box {
+  background: #383853;
+  border: none;
+  margin-left: 2px;
+  margin-bottom: 2px;
+  min-height: 30px;
+  min-width: 110px;
+}
+
+.sysinfo-widgets-bottomright-box {
+  background: #383853;
+  border: none;
+  margin-left: 2px;
+  margin-top: 2px;
+  min-height: 30px;
+  min-width: 110px;
+}

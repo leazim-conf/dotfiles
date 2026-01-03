@@ -1,0 +1,70 @@
+(include "sysinfo/temp/temp.yuck")
+(include "sysinfo/mem/mem.yuck")
+(include "sysinfo/cpu/cpu.yuck")
+
+(defwindow sysinfo-window
+  :class "sysinfo-window"
+  :monitor 0
+  :geometry
+    (geometry :x "83%"
+              :y "4%"
+              :height "110px"
+              :width "300px")
+  (sysinfo-widgets-box)
+)
+
+(defwidget sysinfo-widgets-box []
+  (revealer
+    :transition "slidedown"
+    :reveal true
+    :duration "500ms"
+    (box
+      :class "sysinfo-widgets-box"
+      :orientation "h"
+      :halign "center"
+      :valign "center"
+      (box
+        :class "sysinfo-widgets-left-box"
+        :orientation "v"
+        :halign "center"
+        :valign "center"
+        :space-evenly false
+        (box
+          :class "sysinfo-widgets-topleft-box"
+          :orientation "v"
+          :halign "center"
+          :valign "center"
+          (temp-box)
+        )
+        (box
+          :class "sysinfo-widgets-bootomleft-box"
+          :orientation "v"
+          :halign "center"
+          :valign "center"
+          (mem-box)
+        )
+      )
+      (box
+        :class "sysinfo-widgets-right-box"
+        :orientation "v"
+        :halign "center"
+        :valign "center"
+        :space-evenly false
+        (box
+          :class "sysinfo-widgets-topright-box"
+          :orientation "v"
+          :halign "center"
+          :valign "center"
+          (cpu-box)
+        )
+        (box
+          :class "sysinfo-widgets-bottomright-box"
+          :orientation "v"
+          :halign "center"
+          :valign "center"
+          (cpu-box)
+        )
+      )
+    )
+  )
+)

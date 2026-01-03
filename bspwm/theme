@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+source $HOME/.config/scripts/setup-scripts/logs.sh
+log_file_bspwm="$HOME/.local/share/logs/bspwm.log"
+
+function theme(){
+  bspc config active_border_color  '#C3C3C5'
+  bspc config normal_border_color  '#0d1019' # #09040A
+  bspc config focused_border_color '#C3C3C5'
+
+  log_info "Setup window rules" "$log_file_bspwm"
+}
