@@ -1,0 +1,20 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 30,
+    "spacing": 4,
+
+    "include": [
+        "$HOME/.config/waybar/configs/modules/date.jsonc",
+        "$HOME/.config/waybar/configs/modules/network.jsonc",
+        "$HOME/.config/waybar/configs/modules/volume.jsonc",
+        "$HOME/.config/waybar/configs/modules/workspaces.jsonc",
+        "$HOME/.config/waybar/configs/modules/user.jsonc",
+        "$HOME/.config/waybar/configs/modules/trays.jsonc"
+    ],
+
+    "modules-left": ["custom/launcher","ext/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["custom/trays","network", "pulseaudio"]
+
+}

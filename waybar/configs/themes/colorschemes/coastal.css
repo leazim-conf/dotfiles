@@ -1,0 +1,36 @@
+
+@define-color background @deepest-blue;
+
+@define-color foreground @light-yellow;
+
+@define-color alternative-background @deep-blue;
+
+@define-color warning @red;
+
+@define-color inactive @orange;
+
+@define-color selected-foreground @light-yellow;
+
+@define-color selected-background @mid-blue;
+
+@define-color selected-foreground-hover @mid-blue;
+
+@define-color selected-background-hover @light-yellow;
+
+@define-color white #A0B3D0;
+
+@define-color red #A92828;
+
+@define-color yellow #6C5A49;
+
+@define-color light-yellow #EDE6D6;
+
+@define-color orange #F54927;
+
+@define-color deepest-blue #081A2E;
+
+@define-color deep-blue #0E2A47;
+
+@define-color mid-blue #1F4E6B;
+
+@define-color light-blue #9FB8C9;

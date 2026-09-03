@@ -1,0 +1,34 @@
+
+/* Tema Claro */
+
+@define-color background @white;              /* fundo claro */
+@define-color foreground #1A2A3A;              /* texto principal */
+
+@define-color alternative-background #E8DABA;  /* blocos/containers */
+
+@define-color warning @red;
+@define-color inactive @orange;
+
+@define-color selected-foreground #FFFFFF;
+@define-color selected-background #1F4E6B;
+
+@define-color selected-foreground-hover #1F4E6B;
+@define-color selected-background-hover #DCE7F2;
+
+/* Paleta base ajustada */
+
+@define-color white #EDE6D6;
+
+@define-color red #A92828;
+
+@define-color yellow #A38B6B;         /* levemente mais claro que o original */
+@define-color light-yellow #FFF6E8;   /* fundo suave */
+
+@define-color orange #F54927;
+
+@define-color deepest-blue #0E2A47;   /* usado como destaque, não fundo */
+@define-color deep-blue #1F4E6B;
+
+@define-color mid-blue #3A6F8F;       /* suavizado */
+@define-color light-blue #C9DCE8;     /* mais claro para UI */
+

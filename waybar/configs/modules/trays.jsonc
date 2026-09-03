@@ -1,0 +1,7 @@
+{
+  "custom/trays":{
+    "tooltip": false,
+    "format": "󰍛",
+    "on-click": "wofi --show drun"
+  }
+},

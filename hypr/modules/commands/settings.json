@@ -1,0 +1,6 @@
+{
+  "audio_devices": {
+    "output": "@DEFAULT_SINK@",
+    "input": "@DEFAULT_SOURCE@"
+  }
+}

@@ -1,0 +1,4 @@
+{
+    // O include aqui carrega as definições da sua barra ep
+    "include": ["~/.config/waybar/configs/bars/ep.jsonc"]
+}

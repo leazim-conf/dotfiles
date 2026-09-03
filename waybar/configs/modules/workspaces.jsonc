@@ -1,0 +1,21 @@
+{
+  "ext/workspaces": {
+    "tooltip": false,
+    "active-only": false,
+    "all-outputs": true,
+    "persistent-workspaces": {
+      "*": [1, 2, 3, 4, 5]
+    },
+    "format-icons": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5"
+    },
+    "on-click": "activate",
+    "format": "{icon}",
+    "format-window-separator": " ",
+    "window-rewrite-default": ""
+  }
+},

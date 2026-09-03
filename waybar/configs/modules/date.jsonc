@@ -1,0 +1,9 @@
+{
+  "clock": {
+    "interval": 1,
+    "format": "{:%H:%M}",
+    "format-alt": "{:%H:%M %m/%d}",
+    "tooltip" : false
+    //"tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
+  }
+},

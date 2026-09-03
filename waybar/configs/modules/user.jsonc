@@ -1,0 +1,9 @@
+{
+  "custom/launcher":{
+    "tooltip": false,
+    "format": "",
+    "on-click": "wofi --show drun"
+  }
+},
+
+//󱗼

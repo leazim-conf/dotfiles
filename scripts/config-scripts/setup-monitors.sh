@@ -5,7 +5,7 @@ log_file="$HOME/.local/share/logs/xrandr.log"
 declare -A resolutions
 resolutions=(
   ["HDMI-1"]="1920x1080" 
-  ["DP-1"]="1366x768"
+  ["DP-1"]="1368x768_60.00"
   ["eDP-1"]="1366x768"
 )
 
@@ -35,8 +35,6 @@ function setup_monitors() {
 
   xrandr --output "$monitor" --mode "${resolutions[$monitor]}"
   log_info "Applied resolution: ${resolutions[$monitor]} to $monitor" "$log_file"
-  local teste=$(xrandr | grep " connected")
-  echo "$teste"
   done
 }
 
@@ -46,7 +44,6 @@ function configuration_monitor() {
   
   if [[ -n $(xrandr | grep "HDMI-1 connected")  ]]; then
     shutdown_monitor "eDP-1"
-    return
   fi
   log_info "Set up all monitors" "${log_file}"
 }

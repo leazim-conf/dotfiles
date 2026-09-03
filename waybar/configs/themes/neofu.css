@@ -1,0 +1,86 @@
+@import "colorschemes/coastal.css";
+
+* {
+    font-family: "JetBrainsMono";
+    font-size: 15px;
+    font-weight: 600;
+}
+
+window#waybar {
+    background-color: @background;
+    color: @foreground;
+    padding: 0px 0px;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+#clock,
+#network,
+#custom-launcher,
+#custom-trays,
+#pulseaudio,
+#workspaces {
+    padding: 0px 10px 0px 10px;
+    margin: 0px 0px 0px 0px;
+    background-color: @alternative-background;
+    color: @foreground;
+    border: 1px solid @background;
+    border-radius: 5px;
+    border-bottom: 3px solid @light-blue;
+}
+
+#custom-launcher{
+  font-size: 22px;
+}
+
+#custom-trays {
+    padding: 0px 8px 0px 8px;
+    font-size: 18px;
+}
+
+#pulseaudio.muted {
+    color: @inactive;
+}
+
+#pulseaudio:hover,
+#custom-trays:hover,
+#network:hover {
+    padding: 0px 12px 0px 12px;
+    background-color: @selected-background-hover;
+    color: @selected-foreground-hover;
+    border-bottom: 3px solid @selected-foreground-hover;
+    transition: all 300ms ease-in-out;
+}
+
+#workspaces {
+    padding: 1px 1px;
+    margin: 0px 0px 0px 0px;
+}
+
+#workspaces button {
+    padding: 0px 4px 0px 4px;
+    margin: 1px 2px;
+    background-color: @alternative-background;
+    color: @foreground;
+    border-radius: 3px;
+    transition: all 200ms ease-in-out;
+    background-image: none;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+}
+
+#workspaces button.active {
+    background-color: @selected-background;
+    color: @selected-foreground;
+    border: 1px solid @selected-background;
+    min-width: 24px;
+}
+
+#workspaces button:hover {
+    background-color: @selected-background-hover;
+    color: @selected-foreground-hover;
+    border: 1px solid @selected-background-hover;
+    min-width: 24px;
+}
+
