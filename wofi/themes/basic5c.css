@@ -1,0 +1,62 @@
+@import url(".config/colorschemes/5c/catppuccin.css");
+
+* {
+    font-family: "JetBrainsMono", monospace;
+    font-size: 14px;
+    font-weight: 600;
+    color: @light_lavander;
+}
+
+window {
+    background-color: @surface0;
+    border: 2px solid @base;
+    border-radius: 12px;
+    padding: 8px;
+}
+
+#outer-box {
+    margin: 4px;
+}
+
+#input {
+    background-color: @base;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 10px;
+    margin-bottom: 8px;
+    color: @light_text;
+}
+
+#input:focus {
+    border: none;
+    outline: none;
+}
+
+#inner-box {
+    margin: 2px;
+}
+
+#entry {
+    padding: 6px 10px;
+    border-radius: 8px;
+    color: @light_text;
+}
+
+#entry:selected {
+    background-color: @surface1;
+    color: @light_text;
+}
+
+#img {
+    margin-right: 8px;
+}
+
+/**#text {
+    color: @light_text;
+}
+**/ 
+
+#text:selected {
+    color: @dark_text;
+    font-weight: bold;
+}

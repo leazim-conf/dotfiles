@@ -2,8 +2,8 @@
 --   APPS    --
 ---------------
 
-local terminal = "alacritty"
-local launcher = "wofi --show drun"
+local terminal = "kitty"
+local launcher = "wofi --show drun --style ~/.config/wofi/themes/basic5c.css"
 local browser  = "firefox"
 local discord  = "discord"
 

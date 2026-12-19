@@ -1,0 +1,86 @@
+@import "colorschemes/5c/coastal.css";
+
+* {
+    font-family: "JetBrainsMono";
+    font-size: 13px;
+    font-weight: 600;
+}
+
+window#waybar {
+    background-color: @base;
+    color: @light_text;
+    padding: 0px 0px;
+    transition-property: background-color;
+    transition-duration: .5s;
+}
+
+#clock,
+#network,
+#custom-launcher,
+#custom-trays,
+#wireplumber,
+#workspaces {
+    padding: 0px 10px 0px 10px;
+    margin: 0px 0px 0px 0px;
+    background-color: @surface0;
+    color: @light_text;
+    border: 1px solid @base;
+    border-radius: 5px;
+    border-bottom: 3px solid @surface1;
+}
+
+#custom-launcher{
+  font-size: 22px;
+}
+
+#custom-trays {
+    padding: 0px 8px 0px 8px;
+    font-size: 18px;
+}
+
+#wireplumber.muted {
+    color: @inactive;
+}
+
+#wireplumber:hover,
+#custom-trays:hover,
+#network:hover {
+    padding: 0px 12px 0px 12px;
+    background-color: @surface1;
+    color: @light_text;
+    border-bottom: 3px solid @surface1;
+    transition: all 300ms ease-in-out;
+}
+
+#workspaces {
+    padding: 1px 1px;
+    margin: 0px 0px 0px 0px;
+}
+
+#workspaces button {
+    padding: 0px 4px 0px 4px;
+    margin: 1px 2px;
+    background-color: @surface0;
+    color: @light_text;
+    border-radius: 3px;
+    transition: all 200ms ease-in-out;
+    background-image: none;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+}
+
+#workspaces button.active {
+    background-color: @surface1;
+    color: @dark_text;
+    border: 1px solid @surface1;
+    min-width: 24px;
+}
+
+#workspaces button:hover {
+    background-color: @surface2;
+    color: @dark_text;
+    border: 1px solid @surface2;
+    min-width: 24px;
+}
+

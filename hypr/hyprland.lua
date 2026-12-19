@@ -1,4 +1,5 @@
 require("modules.monitors")
+require("modules.input")
 require("modules.keybinds")
 require("modules.autostart")
 require("modules.env")

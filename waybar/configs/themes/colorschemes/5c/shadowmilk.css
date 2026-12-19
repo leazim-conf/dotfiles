@@ -1,0 +1,22 @@
+
+@define-color prusian_blue #000229;
+
+@define-color velvet_orchid #220A38;
+
+@define-color majorelle_blue #6A4DD4;
+
+@define-color wisteria_blue #A4A7E3;
+
+@define-color alice_blue #E2ECF5;
+
+@define-color base @prusian_blue;
+
+@define-color surface0 @velvet_orchid;
+
+@define-color surface1 @wisteria_blue;
+
+@define-color surface2 @majorelle_blue;
+
+@define-color light_text @alice_blue;
+
+@define-color dark_text @prusian_blue;

@@ -1,0 +1,112 @@
+@import url("../../../colorschemes/5plusc/catppuccin.css");
+
+* {
+  font-family: "JetBrainsMono";
+  font-size: 13px;
+  font-weight: 600;
+}
+
+window#waybar {
+  background-color: @base;
+  color: @light_text;
+  padding: 0px 0px;
+  transition-property: background-color;
+  transition-duration: .5s;
+}
+
+#clock,
+#network,
+#custom-launcher,
+#wireplumber,
+#workspaces {
+  padding: 0px 10px 0px 10px;
+  margin: 0px 0px 0px 0px;
+  background-color: @surface0;
+  color: @light_text;
+  border: 1px solid @base;
+  border-radius: 5px;
+}
+
+#custom-launcher {
+  font-size: 22px;
+  border-bottom: 3px solid @mauve;
+}
+
+#workspaces {
+  border-bottom: 3px solid @lavander;
+}
+
+#clock {
+  border-bottom: 3px solid @teal;
+}
+
+#network {
+  border-bottom: 3px solid @peach;
+}
+
+#wireplumber {
+  border-bottom: 3px solid @marroon;
+}
+
+#wireplumber.muted {
+  color: @inactive;
+}
+
+#workspaces {
+    padding: 1px 1px;
+    margin: 0px 0px 0px 0px;
+}
+
+#workspaces button {
+    padding: 0px 4px 0px 4px;
+    margin: 1px 2px;
+    background-color: @surface0;
+    color: @light_text;
+    border-radius: 3px;
+    transition: all 200ms ease-in-out;
+    background-image: none;
+    box-shadow: none;
+    text-shadow: none;
+    outline: none;
+}
+
+#workspaces button.active {
+    background-color: @lavander;
+    color: @dark_text;
+    border: 1px solid @lavander;
+    min-width: 24px;
+}
+
+#custom-launcher:hover,
+#clock:hover,
+#wireplumber:hover,
+#network:hover {
+  padding: 0px 12px 0px 12px;
+  color: @dark_text;
+  transition: all 300ms ease-in-out;
+  border-bottom: 3px solid @surface0;
+}
+
+#custom-launcher:hover {
+  background-color: @mauve;
+}
+
+#clock:hover {
+  background-color: @teal;
+}
+
+#network:hover {
+  background-color: @peach;
+}
+
+#wireplumber:hover {
+  background-color: @marroon;
+}
+
+#workspaces button:hover {
+    background-color: @sky;
+    color: @dark_text;
+    border: 1px solid @sky;
+    min-width: 24px;
+}
+

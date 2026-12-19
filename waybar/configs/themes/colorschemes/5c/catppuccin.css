@@ -1,0 +1,21 @@
+@define-color deep_purple #1E1E2E;
+
+@define-color deepest_purple #181825;
+
+@define-color lavander #B4BEFE;
+
+@define-color sky #89DCEB;
+
+@define-color light_lavander #A6ADC8;
+
+@define-color base @deepest_purple;
+
+@define-color surface0 @deep_purple;
+
+@define-color surface1 @lavander;
+
+@define-color surface2 @sky;
+  
+@define-color light_text @light_lavander;
+
+@define-color dark_text @deepest_purple;

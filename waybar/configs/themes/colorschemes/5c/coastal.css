@@ -1,0 +1,21 @@
+@define-color deepest-blue #081A2E;
+
+@define-color deep-blue #0E2A47;
+
+@define-color mid-blue #4C819C;
+
+@define-color light-blue #9FB8C9;
+
+@define-color light-yellow #EDE6D6;
+
+@define-color base @deepest-blue;
+
+@define-color surface0 @deep-blue;
+
+@define-color surface1 @mid-blue;
+
+@define-color surface2 @light-blue;
+
+@define-color light_text @light-yellow;
+
+@define-color dark_text @deepest-blue;
